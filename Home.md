@@ -40,6 +40,6 @@ Una vez introducido bien los datos, le daremos la bienvenida y le mostraremos el
 Después de esto, se saldrá del programa.
 
 **3. Ayuda**  
-
+En esta opción se le proporcionará la información sobre secretaría, tanto el correo como dos números de teléfonos.
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/opcion%203.png)
 **4. Salir del programa**
