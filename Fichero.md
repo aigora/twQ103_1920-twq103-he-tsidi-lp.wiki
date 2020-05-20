@@ -6,4 +6,5 @@ ya que solo se añaden datos al fichero en el registro. Usamos la opción "a" pa
 nuevos datos al fichero, ya que la "w" los sobreescribe y nos parecía ineficiente. Usamos el vector de estructuras con los 
 datos del fichero para hacernos más fácil el trabajar con los datos, y ahorrarnos líneas de
 programa y sobrecarga del compilador. En el fichero los datos están ordenados de la siguiente manera:
+
 "Titulo" "Nombre" "Primer Apellido" "Número de Matrícula" "Correo UPM" "Contraseña"
