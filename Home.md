@@ -34,6 +34,9 @@ Al pulsar esta opción, el programa cuenta con que ya ha sido registrado, por lo
 
 De ser introducidos incorrectamente, se le pedirá de nuevo indefinidamente hasta que lo introduzca bien.
 Una vez introducido bien los datos, le daremos la bienvenida y le mostraremos el mes de junio para que pueda consultar cuando tendrá sus exámenes finales, pero todavía se tendrá que decidir de que asignatura se examinará ese día. 
+
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/calendario.png)
+
 Después de esto, se saldrá del programa.
 
 **3. Ayuda**  
