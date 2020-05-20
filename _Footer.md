@@ -5,3 +5,4 @@ Para poder acceder a la opción que desea deberá introducir por teclado el núm
 
 
 **1. Registrarse como nuevo usuario**  
+En esta opción, 
