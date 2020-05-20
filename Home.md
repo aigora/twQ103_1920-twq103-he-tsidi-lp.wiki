@@ -37,7 +37,9 @@ Una vez introducido bien los datos, le daremos la bienvenida y le mostraremos el
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/calendario.png)
 
-Después de esto, se saldrá del programa.
+Después de esto, se le mostrará un mensaje de despedida.
+
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/despedida.png)
 
 **3. Ayuda**  
 En esta opción se le proporcionará la información sobre secretaría, tanto el correo como dos números de teléfonos.
