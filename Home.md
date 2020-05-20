@@ -47,8 +47,7 @@ En esta opción se le proporcionará la información sobre secretaría, tanto el
 
 **4. Salir del programa**
 
-Una vez seleccionada esta opción, se le volverá a preguntar si está seguro de que quiere salir, por si fue un error, de no serlo, con introducir de nuevo el número 4 se saldrá del programa. 
-Y se le mostrará un mensaje de despedida.
+Una vez seleccionada esta opción, se le volverá a preguntar si está seguro de que quiere salir, por si fue un error, de no serlo, con introducir de nuevo el número 4 se saldrá del programa y se le mostrará un mensaje de despedida.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/opcion%204.png)
 
