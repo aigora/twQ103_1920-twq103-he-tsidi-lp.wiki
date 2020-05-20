@@ -25,7 +25,7 @@ Cabe destacar que se hace uso de `getch(0)` para que permanezca en pantalla hast
 
 ### cFichero:
 Esta función es básica para el correcto funcionamiento del programa ya que el usuario que consiga poder inscribirse en uno de los grados quedará guardado en, _Usuarios.txt_, único fichero utilizado en el programa.
-Para poder hacer uso de los datos almacenados en él mismo, requerido para el inicio de sesión, se emplea el vector de estructuras 
+Para poder hacer uso de los datos almacenados en el mismo, esta función abre el fichero en modo lectura y los saca por pantalla mediante el siguiente código:
 `	int j = 0;
 	FILE*pfichero;
 
@@ -39,6 +39,30 @@ Para poder hacer uso de los datos almacenados en él mismo, requerido para el in
 	fclose(pfichero);
 
 	return j;`
+Consiste en una función paso por referencia que recibe el vector de estructuras _struct datosEvau alumno[]_ y devuelve el entero _j_ que se usará en el main como contador.
+Su uso en el main consiste en `j = cFichero(alumno)` que incrementa el alumno que se va a registrar y en ``
+
+
+### Registro:
+En el main, tras haber seleccionado la opción **1-Registrarse como nuevo usuario** y completado las preguntas con las calificaciones obtenidas en la Evau, de resultar admitido en alguno de los grados(o tras haber podido elegir entre varios), se llama a la función y se le introducen los parámetros enteros _alumno_ y _j_ para poder guardarlo en el fichero.
+Esta función se llama en cada uno de los 7 **cases** del **switch (opCarrera)** , por ejemplo:
+`case 2: //Mecanica
+
+					if(mediaEvau < 7.89){
+						printf("\nLo sentimos, su nota es menor de la requerida para esta carrera");
+						break;
+					}
+
+					printf("Ha seleccionado Ingenieria Mecanica\n");
+
+					strcpy(alumno[j].titulo, tm);
+					
+					fflush(stdin);
+
+					j = registro(alumno, j);
+
+				break;`
+
 
 
 
