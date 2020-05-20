@@ -7,7 +7,8 @@ Al plantearlo propusimos los siguientes objetivos:
 * La función de inicio de sesión sirve para los alumnos ya registrados.
 * Para contactar con secretaría se ofrece un apartado de ayuda en el menú.
 
-Comparando esos objetivos iniciales con el resultado final nos parece haberlos desarrollado y conseguido todos e incluso hemos implementado el inicio de sesión con dos funciones básicas ya que el peso del programa ha recaído en torno al registro. Comparando el resultado final con el objetivo 3, en vez de guardar los datos del solicitante en el fichero correspondiente a su titulación, hemos creamos un fichero en el que recogiese todos los datos y la titulación correspondiente en un solo fichero.
+Comparando esos objetivos iniciales con el resultado final nos parece haberlos desarrollado completamente mediante la ampliación del algoritmo y conseguido todos. Además, hemos implementado el inicio de sesión con dos funciones básicas ya que el peso del programa ha recaído en torno al registro.
+Respecto al objetivo inicial 3, en vez de guardar los datos del solicitante en el fichero correspondiente a su titulación, hemos creado un fichero en el que se recojan todos los datos y la titulación correspondiente de cada alumno.
 
 
 ### Demostración:
