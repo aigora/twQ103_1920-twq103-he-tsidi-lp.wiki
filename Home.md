@@ -25,4 +25,4 @@ Se le pedirá que introduzca el nombre y el apellido. Automáticamente, se le ge
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/introducir%20datos.png)
 
-
+Y ya estaría resgristado en la ETSIDI.
