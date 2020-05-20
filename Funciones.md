@@ -2,7 +2,7 @@ Nuestro programa consta de ocho funciones, incluyendo el main.
 
 Las funciones correspondientes al **banner**, **calendario** y el **main** son las únicas que no reciben ningún tipo de dato.
 Las dos funciones que van a trabajar con los datos del fichero, **registro** e **inicio de sesión**, están compuestas por dos argumentos:
-* El vector de estructuras, _struct datosEvau alumno[]_ , empleado para poder utilizar los datos del fichero.
+* El vector de estructuras, _struct datosEvau alumno[]_ , empleado para poder utilizar los datos del fichero y que se va actualizando con cada nuevo registro mediante el empleo de la variable **valido**.
 `	char titulo[4];
 	char nombre[50];
 	char apellido[50];
@@ -42,26 +42,60 @@ Para poder hacer uso de los datos almacenados en el mismo, esta función abre el
 Consiste en una función paso por referencia que recibe el vector de estructuras _struct datosEvau alumno[]_ y devuelve el entero _j_ que se usará en el main como contador.
 Su uso en el main consiste en `j = cFichero(alumno)` que incrementa el alumno que se va a registrar y en ``
 
+### Menú:
+La función menú es del tipo void ya que no devuelve ningún valor, consiste en una serie de **printf** 
+``printf("Bienvenido al Programa de Preinscripcion de la Politecnica\n");
+
+printf("Introduzca opcion:\n");
+printf("1 - Registrarse como nuevo usuario\n");
+printf("2 - Iniciar sesion\n");
+printf("3 - Ayuda\n");
+printf("4 - Salir del programa\n");``
+
+Es llamada en el main con un bucle **do while**
+`	do{
+
+		menu();
+		fflush(stdin);
+		scanf("%d", &opcion);
+
+		system("cls");
+
+		break;
+
+	}while(opcion != 4);
+
+		if(opcion == 4){
+			valido=1;
+			printf("Seguro que quiere salir?\n\n");
+			menu();
+			fflush(stdin);
+			scanf("%d", &opcion);`
+
+
+
 
 ### Registro:
 En el main, tras haber seleccionado la opción **1-Registrarse como nuevo usuario** y completado las preguntas con las calificaciones obtenidas en la Evau, de resultar admitido en alguno de los grados(o tras haber podido elegir entre varios), se llama a la función y se le introducen los parámetros enteros _alumno_ y _j_ para poder guardarlo en el fichero.
 Esta función se llama en cada uno de los 7 **cases** del **switch (opCarrera)** , por ejemplo:
 `case 2: //Mecanica
+if(mediaEvau < 7.89){
+printf("\nLo sentimos, su nota es menor de la requerida para esta carrera");
+break;
+}
 
-					if(mediaEvau < 7.89){
-						printf("\nLo sentimos, su nota es menor de la requerida para esta carrera");
-						break;
-					}
+printf("Ha seleccionado Ingenieria Mecanica\n");
 
-					printf("Ha seleccionado Ingenieria Mecanica\n");
-
-					strcpy(alumno[j].titulo, tm);
+strcpy(alumno[j].titulo, tm);
 					
-					fflush(stdin);
+fflush(stdin);
 
-					j = registro(alumno, j);
+j = registro(alumno, j);
 
-				break;`
+break;`
+
+### Inicio de sesión:
+La función 
 
 
 
