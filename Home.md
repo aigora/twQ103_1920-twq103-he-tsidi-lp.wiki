@@ -21,4 +21,8 @@ Posteriormente, una vez superando la nota de corte seleccionará la carrera en l
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/seleccionar%20carrera%20que%20desee.png)
 
+Se le pedirá que introduzca el nombre y el apellido. Automáticamente, se le generará un numero de matricula y un correo, con la extension @alumnos.upm.es. Después, se le pedirá que introduzca una contraseña para el correo.
+
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/introducir%20datos.png)
+
 
