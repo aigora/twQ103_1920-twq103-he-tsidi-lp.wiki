@@ -21,6 +21,7 @@ Conforme avanza el programa se van encontrando diversas líneas `system("cls");`
 Esta función imprime por pantalla una "logo" al ejecutarse el programa.
 Al estar compuesta únicamente por printf se ha declarado como **void banner**.
 Cabe destacar que se hace uso de `getch(0)` para que permanezca en pantalla hasta que se presione otra tecla.
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/banner.png)
 
 ### cFichero:
 Esta función es básica para el correcto funcionamiento del programa ya que el usuario que consiga poder inscribirse en uno de los grados quedará guardado en, _Usuarios.txt_, único fichero utilizado en el programa.
