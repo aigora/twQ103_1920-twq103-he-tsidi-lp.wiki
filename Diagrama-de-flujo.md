@@ -1,1 +1,1 @@
-j
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/Flujograma%20.jpg)
