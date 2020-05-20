@@ -1,4 +1,12 @@
-Al plantear este programa nos planteamos los siguientes objetivos:
+El programa se basa en agilizar el proceso de admisión a alguno de los grados de la ETSIDI.
+Al plantearlo propusimos los siguientes objetivos:
+* Calcular la nota del estudiante que solicite el acceso a un grado de la ETSIDI.
+* Superada la nota mínima establecida por la facultad, el estudiante * podrá elegir un grado e intentar matricularse.
+* De resultar apto para la titulación, el programa dará la opción al estudiante de registrarse.
+* En el registro se pedirán los datos del solicitante y se generará un número de matricula y un correo, todo ello se guardará en el fichero correspondiente a la titulación.
+* La función de inicio de sesión sirve para los alumnos ya registrados.
+* Para contactar con secretaría se ofrece un apartado de ayuda en el menú.
+Nos parece haberlos desarrollado y conseguido todos e incluso hemos implementado el inicio de sesión con dos funciones básicas ya que el peso del programa ha recaído en torno al registro de  
 
 
 ### Demostración:
