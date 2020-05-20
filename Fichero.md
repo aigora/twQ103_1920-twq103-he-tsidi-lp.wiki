@@ -4,4 +4,5 @@ Los datos se guardan en el fichero Usuarios.txt tras registrarse, ya que solo se
 Usamos la opción "a" para añadir los nuevos datos al fichero, ya que la "w" los sobreescribe y nos parecía ineficiente. Usamos el vector de estructuras con los datos del fichero para hacernos más fácil el trabajar con los datos, y ahorrarnos líneas de algoritmo y sobrecarga del compilador. 
 
 En el fichero los datos están ordenados de la siguiente manera:
+
 "Titulo" "Nombre" "Primer Apellido" "Número de Matrícula" "Correo UPM" "Contraseña"
