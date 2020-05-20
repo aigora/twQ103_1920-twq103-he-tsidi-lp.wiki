@@ -53,6 +53,7 @@ printf("3 - Ayuda\n");
 printf("4 - Salir del programa\n");``
 
 Es llamada en el main con un bucle **do while**
+
 `	do{
 
 		menu();
@@ -72,12 +73,18 @@ Es llamada en el main con un bucle **do while**
 			fflush(stdin);
 			scanf("%d", &opcion);`
 
-
+La opción 3 se encuentra al final del fichero
+`	if(opcion == 3){
+		    valido=1;
+			printf("\nContacte con la secretaria de la ETSIDI:\n910677450 / 910677451 \nO a traves de nuestro e-mail: \nsecretaria.etsidi@upm.es ");
+		}
+`
 
 
 ### Registro:
 En el main, tras haber seleccionado la opción **1-Registrarse como nuevo usuario** y completado las preguntas con las calificaciones obtenidas en la Evau, de resultar admitido en alguno de los grados(o tras haber podido elegir entre varios), se llama a la función y se le introducen los parámetros enteros _alumno_ y _j_ para poder guardarlo en el fichero.
 Esta función se llama en cada uno de los 7 **cases** del **switch (opCarrera)** , por ejemplo:
+
 `case 2: //Mecanica
 if(mediaEvau < 7.89){
 printf("\nLo sentimos, su nota es menor de la requerida para esta carrera");
@@ -95,7 +102,77 @@ j = registro(alumno, j);
 break;`
 
 ### Inicio de sesión:
-La función 
+La función **int iSesion(struct datosEvau alumno[],int j)** recibe los parámetros y devuelve un entero, **encontrado**.
+`int encontrado = 0, i;
+			char intr[100], cintr[100];
+			
+			fflush(stdin);
+			
+			while(encontrado==0){
+				
+				fflush(stdin);
+				printf("Introduzca su correo de la UPM: ");
+				gets(intr);
+			
+				printf("Introduzca su contraseña: ");			
+				gets(cintr);
+				
+				for(i=0; i<j; i++){
+					
+					if((strcmp(intr, alumno[i].correo)==0)&&(strcmp(cintr, alumno[i].contr)==0)){
+							encontrado = 1;
+							break;
+					}	
+				}	
+				system("cls");			
+			}
+			printf("Bienvenido %s %s, grado %s\n\n", alumno[i].nombre, alumno[i].apellido, alumno[i].titulo);
+	return encontrado;`
+
+En el main, tras elegir la opción **2-Iniciar sesion** del **menú**
+se llama a la función proporcionándole los valores de _alumno_ y _j_.
+Tras validarse como usuario registrado y poder acceder a la sesión, se muestra por pantalla un calendario mensual y se permite al usuario consultar los eventos del mismo.
+
+### Calendario:
+Esta función **void calendario** muestra el mes de junio gracias a una matriz
+
+`	int cal[5][7];
+	int p=1, l, i;
+
+	for(i=0; i<5; i++){
+		for(l=0; l<7; l++){
+			cal[i][l] = p++;
+			if(cal[i][l] >= 31){
+			p=1;
+			}
+		}
+	}
+	printf("Mes de Junio\n\n");
+	for (i=0; i<5; i++){
+		for(l=0; l<7; l++){
+  			if(cal[i][l] > 9){
+			  	printf("%d ", cal[i][l]);
+			} else{
+				printf("0%d ", cal[i][l]);
+			}
+	  }
+	  printf("\n");
+  }
+}`
+
+### Eventos del calendario:
+**void eventosCalendario(int dia)**, es una función a la que se accede tras el inicio de sesión y recibe un entero, _dia_, desde el main 
+`int dia=1;
+			printf("Introduzca el dia que quiere consultar:\n");
+			scanf("%d",&dia);
+			
+			while(dia<1 || dia>31){
+				printf("El dia seleccionado no es valido, vuelva a introducirlo\n");
+				scanf("%d",&dia);
+			}
+						
+			eventosCalendario(dia);`
+
 
 
 
