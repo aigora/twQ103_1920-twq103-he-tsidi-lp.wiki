@@ -41,4 +41,5 @@ Después de esto, se saldrá del programa.
 
 **3. Ayuda**  
 
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/opcion%203.png)
 **4. Salir del programa**
