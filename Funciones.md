@@ -16,7 +16,7 @@ Las dos funciones que van a trabajar con los datos del fichero, **registro** e *
 Las funciones **registro** e **iSesion** han sido creadas con el propósito de realizar las opciones principales del menú, el cual también es una función, el resto son implementaciones de esas dos funciones pilares del programa.
 
 Conforme avanza el programa se van encontrando diversas líneas `system("cls");` que permiten ir limpiando la pantalla, su uso requiere la librería **#include <windows.h>**
-También se ha hecho uso de la librería **string.h**.
+También se ha hecho uso de la librería **string.h**: _strcpy_ en los **cases** de elección de carrera y _strcmp_ en el inicio de sesión.
 
 ### Banner:
 Esta función imprime por pantalla una "logo" al ejecutarse el programa.
@@ -84,10 +84,9 @@ La opción 3 se encuentra al final del fichero
 
 ### Registro:
 En el main, tras haber seleccionado la opción **1-Registrarse como nuevo usuario** y completado las preguntas con las calificaciones obtenidas en la Evau, de resultar admitido en alguno de los grados(o tras haber podido elegir entre varios), se llama a la función y se le introducen los parámetros enteros _alumno_ y _j_ para poder guardarlo en el fichero.
-Esta función se llama en cada uno de los 7 **cases** del **switch (opCarrera)** , por ejemplo:
+Esta función se llama en cada uno de los 7 **cases** del **switch (opCarrera)** , por ejemplo en el **case 2**
 
-`case 2: //Mecanica
-if(mediaEvau < 7.89){
+`if(mediaEvau < 7.89){
 printf("\nLo sentimos, su nota es menor de la requerida para esta carrera");
 break;
 }
