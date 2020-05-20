@@ -5,4 +5,4 @@ Para poder acceder a la opción que desea deberá introducir por teclado el núm
 
 
 **1. Registrarse como nuevo usuario**  
-En esta opción, 
+En esta opción, se le pedirán los datos sobre la evau. Primero se le pedirá que introduzca por teclado el numero de asignaturas examinadas, que deberá ser mayor que 4 y menor que 7. A continuación, cumpliendo esa condición, se le pedirá que introduzca la nota de dichas asignaturas, y automáticamente se le hará la media. Si la media es superior a 6.23, podrá  cursar algún grado de la facultad, sino, su nota no superó la mínima nota corte de la facultad por lo que no podrá acceder. Posteriormente, seleccionará la carrera en la que quiera matricularse. 
