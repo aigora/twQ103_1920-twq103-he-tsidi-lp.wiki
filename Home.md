@@ -28,3 +28,6 @@ Se le pedirá que introduzca el nombre y el apellido. Automáticamente, se le ge
 Y ya estaría registrado en la ETSIDI.
 
 **2. Iniciar sesión**  
+
+**3. Ayuda**  
+**4. Salir del programa*  
