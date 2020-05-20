@@ -1,7 +1,7 @@
-###Objetivos y funcionalidad del programa:
-La idea de este trabajo consistió en permitir 
+Al plantear este programa nos planteamos los siguientes objetivos:
 
 
+### Demostración:
 En primer lugar, una vez ejecutado el programa aparecerá el menú principal, en el cual se le mostrarán 4 opciones para elegir. 
 Para poder acceder a la opción que desea deberá introducir por teclado el número de la opción, y a si poder poder acceder a lo demás. Según el número que introduzca, podrá hacer lo siguiente:
 
