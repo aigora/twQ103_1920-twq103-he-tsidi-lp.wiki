@@ -44,4 +44,6 @@ Después de esto, se le mostrará un mensaje de despedida.
 **3. Ayuda**  
 En esta opción se le proporcionará la información sobre secretaría, tanto el correo como dos números de teléfonos.
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/opcion%203.png)
+
 **4. Salir del programa**
+Una vez seleccionada esta opción, se le volverá a preguntar si está seguro de que quiere salir, por si fue un error, de no serlo, con introducir de nuevo el numero 4 se saldrá del programa. 
