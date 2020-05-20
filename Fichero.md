@@ -6,3 +6,7 @@ Usamos la opción "a" para añadir los nuevos datos al fichero, ya que la "w" lo
 En el fichero los datos están ordenados de la siguiente manera:
 
 "Titulo" "Nombre" "Primer Apellido" "Número de Matrícula" "Correo UPM" "Contraseña"
+
+Así es como se guardarían los datos en el fichero:
+
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/fichero.png)
