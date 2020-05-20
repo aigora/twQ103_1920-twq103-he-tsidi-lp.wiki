@@ -6,7 +6,8 @@ Al plantearlo propusimos los siguientes objetivos:
 * En el registro se pedirán los datos del solicitante y se generará un número de matricula y un correo, todo ello se guardará en el fichero correspondiente a la titulación.
 * La función de inicio de sesión sirve para los alumnos ya registrados.
 * Para contactar con secretaría se ofrece un apartado de ayuda en el menú.
-Nos parece haberlos desarrollado y conseguido todos e incluso hemos implementado el inicio de sesión con dos funciones básicas ya que el peso del programa ha recaído en torno al registro de 
+
+Comparando esos objetivos iniciales con el resultado final nos parece haberlos desarrollado y conseguido todos e incluso hemos implementado el inicio de sesión con dos funciones básicas ya que el peso del programa ha recaído en torno al registro. Comparando el resultado final con el objetivo 3, en vez de guardar los datos del solicitante en el fichero correspondiente a su titulación, hemos creamos un fichero en el que recogiese todos los datos y la titulación correspondiente en un solo fichero.
 
 
 ### Demostración:
