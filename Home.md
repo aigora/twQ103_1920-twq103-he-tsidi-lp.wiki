@@ -20,3 +20,5 @@ A continuación, cumpliendo esa condición, se le pedirá que introduzca la nota
 Posteriormente, una vez superando la nota de corte seleccionará la carrera en la que quiera matricularse. Cada grado requiere una nota mínima, por lo que se comprobara que es mayor, y de ser así, se le pedirán los datos para poder registrarse.   
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/seleccionar%20carrera%20que%20desee.png)
+
+
