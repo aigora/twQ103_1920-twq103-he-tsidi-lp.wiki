@@ -14,3 +14,4 @@ En esta opción, se le pedirán los datos sobre la evau. Primero se le pedirá q
 A continuación, cumpliendo esa condición, se le pedirá que introduzca la nota de dichas asignaturas, y automáticamente se le hará la media. Si la media es superior a 6.23, podrá  cursar algún grado de la facultad, sino, su nota no superó la mínima nota corte de la facultad por lo que no podrá acceder.
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/notas.png)
 Posteriormente, una vez superando la nota de corte seleccionará la carrera en la que quiera matricularse. Cada grado requiere una nota mínima, por lo que se comprobara que es mayor, y de ser así, se le pedirán los datos para poder registrarse.   
+![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/seleccionar%20carrera%20que%20desee.png)
