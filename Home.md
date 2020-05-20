@@ -28,6 +28,6 @@ Se le pedirá que introduzca el nombre y el apellido. Automáticamente, se le ge
 Y ya estaría registrado en la ETSIDI.
 
 **2. Iniciar sesión**  
-
+Al pulsar esta opción, el programa cuenta con que ya ha sido registrado, por lo que para verificarlo se le pedirá el corre de la politécnica, y su contraseña.
 **3. Ayuda**  
-**4. Salir del programa*  
+**4. Salir del programa**
