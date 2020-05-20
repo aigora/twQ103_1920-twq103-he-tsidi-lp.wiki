@@ -28,9 +28,11 @@ Se le pedirá que introduzca el nombre y el apellido. Automáticamente, se le ge
 Y ya estaría registrado en la ETSIDI.
 
 **2. Iniciar sesión**  
-Al pulsar esta opción, el programa cuenta con que ya ha sido registrado, por lo que para verificarlo se le pedirá el correo de la politécnica y su contraseña.
+Al pulsar esta opción, el programa cuenta con que ya ha sido registrado, por lo que para verificarlo se le pedirá el correo de la politécnica y su contraseña. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-he-tsidi-lp/blob/master/Imagenes/opcion%202.png)
+
+De ser introducidos incorrectamente, se le pedirá de nuevo indefinidamente hasta que lo introduzca bien.
 
 **3. Ayuda**  
 **4. Salir del programa**
