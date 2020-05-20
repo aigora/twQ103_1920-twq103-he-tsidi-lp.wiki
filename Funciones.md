@@ -16,6 +16,7 @@ Las dos funciones que van a trabajar con los datos del fichero, **registro** e *
 Las funciones **registro** e **iSesion** han sido creadas con el propósito de realizar las opciones principales del menú, el cual también es una función, el resto son implementaciones de esas dos funciones pilares del programa.
 
 Conforme avanza el programa se van encontrando diversas líneas `system("cls");` que permiten ir limpiando la pantalla, su uso requiere la librería **#include <windows.h>**
+También se ha hecho uso de la librería **string.h**.
 
 ### Banner:
 Esta función imprime por pantalla una "logo" al ejecutarse el programa.
