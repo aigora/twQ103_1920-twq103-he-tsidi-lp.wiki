@@ -1,4 +1,5 @@
 El programa se basa en agilizar el proceso de admisión a los grados de la ETSIDI.
+
 Al plantearlo propusimos los siguientes objetivos:
 * Calcular la nota del estudiante que solicite el acceso a un grado de la ETSIDI.
 * Superada la nota mínima establecida por la facultad, el estudiante * podrá elegir un grado e intentar matricularse.
